@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
-from pelican.plugins.obsidian_callouts import _process_html, _render_callout
+from pelican.plugins.obsidian_callouts.obsidian_callouts import (
+    _process_html,
+    _render_callout,
+)
 
 
 # ---------------------------------------------------------------------------
