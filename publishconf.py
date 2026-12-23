@@ -6,7 +6,7 @@ import subprocess
 import sys
 
 sys.path.append(os.curdir)
-from pelicanconf import *  # noqa: F403
+from pelicanconf import *
 
 # Cache busting: use the current git commit hash so browsers reload static
 # assets (CSS, JS) after every deploy. Falls back to a timestamp if git
@@ -20,7 +20,7 @@ try:
         .decode()
         .strip()
     )
-except Exception:
+except (OSError, subprocess.SubprocessError):
     import time
 
     THEME_VERSION = str(int(time.time()))

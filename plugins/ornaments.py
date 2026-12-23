@@ -36,7 +36,6 @@ import re
 
 from pelican import signals
 
-
 # Matches [ref]...[/ref] including multi-line note text.
 # Deliberately non-greedy so consecutive refs don't merge.
 _REF_RE = re.compile(r"\[ref\](.*?)\[/ref\]", re.DOTALL)
