@@ -1,7 +1,6 @@
 import re
 from html.parser import HTMLParser
 
-
 _VOID_ELEMENTS = frozenset(
     {
         "area",
@@ -25,7 +24,7 @@ _VOID_ELEMENTS = frozenset(
 class _SummaryCleaner(HTMLParser):
     """Strip headings (h1-h6) and pelican-callout blocks from summary HTML."""
 
-    _SKIP_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
+    _SKIP_TAGS = frozenset({"h1", "h2", "h3", "h4", "h5", "h6"})
 
     def __init__(self):
         super().__init__(convert_charrefs=False)

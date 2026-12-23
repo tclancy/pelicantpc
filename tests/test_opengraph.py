@@ -2,14 +2,13 @@
 
 from __future__ import annotations
 
-import sys
 import os
+import sys
 from datetime import datetime
 from unittest.mock import MagicMock
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "plugins"))
 import opengraph
-
 
 DEFAULT_SETTINGS = {
     "SITEURL": "https://tomclancy.info",

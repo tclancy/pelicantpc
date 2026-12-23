@@ -2,14 +2,13 @@
 
 from __future__ import annotations
 
-import sys
 import os
+import sys
 
 # Ensure pelicanconf is importable from the project root
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from pelicanconf import _clean_summary, _strip_leading_h1
-
 
 # ─── _strip_leading_h1 ────────────────────────────────────────────────────────
 

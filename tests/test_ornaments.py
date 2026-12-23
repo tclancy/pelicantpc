@@ -2,17 +2,14 @@
 
 from __future__ import annotations
 
+import os
+import sys
 from unittest.mock import MagicMock
-
 
 # Import the plugin directly (not via pelican's loader) so we can unit-test
 # the processing functions in isolation.
-import sys
-import os
-
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "plugins"))
 import ornaments
-
 
 # ---------------------------------------------------------------------------
 # Helpers
